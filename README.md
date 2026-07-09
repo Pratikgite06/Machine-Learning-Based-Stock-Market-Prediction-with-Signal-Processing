@@ -1,32 +1,77 @@
-# 📈 Stock Price Prediction Using Digital Signal Processing and Machine Learning
+# Stock Price Prediction Using Digital Signal Processing and Machine Learning
 
-## Overview
+## About
 
-This project predicts stock closing prices by combining **Digital Signal Processing (DSP)** techniques with **Machine Learning** algorithms. Historical stock market data is collected from Yahoo Finance, preprocessed using signal filtering and denoising methods, and used to train predictive models.
+This project predicts stock closing prices using historical stock market data. It uses some Digital Signal Processing (DSP) techniques to clean the data before training Machine Learning models for prediction.
 
-The system also generates a **5-business-day stock price forecast**, evaluates model performance, and visualizes the prediction results.
-
----
+The project downloads stock data from Yahoo Finance, processes it, trains the models, and predicts the next 5 business days of stock prices.
 
 ## Features
 
-- Download historical stock data using Yahoo Finance
-- Apply Digital Signal Processing techniques
-  - Butterworth Low-Pass Filter
-  - Wavelet Denoising
-  - Moving Average Smoothing
-  - FFT-Based Spectral Analysis
-- Feature Engineering
-  - Moving Averages (MA7, MA21)
-  - Lag Features
-  - Daily Returns
-  - Residual Features
-- Train Machine Learning models
-  - Linear Regression
-  - Random Forest Regressor
-- Evaluate models using multiple performance metrics
-- Generate future stock price predictions
-- Save trained models for reuse
+- Download stock data using Yahoo Finance
+- Apply Butterworth filter and Wavelet denoising
+- Create moving average and lag features
+- Train Linear Regression and Random Forest models
+- Compare model performance
+- Predict future stock prices
+- Save prediction results and graphs
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SciPy
+- PyWavelets
+- Scikit-learn
+- yfinance
+- joblib
+
+## How to Run
+
+1. Install the required libraries.
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Run the project.
+
+```bash
+python dsp.py
+```
+
+## Output
+
+The project will:
+
+- Download stock market data
+- Process the data using DSP techniques
+- Train the Machine Learning models
+- Display evaluation results
+- Predict the next 5 business days
+- Save graphs and trained models
+
+## Project Files
+
+```
+dsp.py          # Main program
+models/         # Saved models
+plots/          # Output graphs
+forecast.csv    # Future predictions
+```
+
+## Future Improvements
+
+- Add more Machine Learning models
+- Support multiple stocks
+- Build a web interface
+- Improve prediction accuracy
+
+## Author
+
+Pratik Gite- Save trained models for reuse
 - Visualize stock trends and predictions
 
 ---
